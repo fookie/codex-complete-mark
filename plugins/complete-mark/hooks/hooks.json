@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [{
+      "hooks": [{
+        "type": "command",
+        "command": "python3 -I -S \"${PLUGIN_ROOT}/hooks/mark.py\"",
+        "commandWindows": "python -I -S \"${PLUGIN_ROOT}/hooks/mark.py\"",
+        "timeout": 12
+      }]
+    }]
+  }
+}

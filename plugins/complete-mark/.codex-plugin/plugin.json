@@ -1,0 +1,22 @@
+{
+  "name": "complete-mark",
+  "version": "0.2.0",
+  "description": "为当前 Codex 对话标记已完成、已废弃，或恢复为未完成。只改标题，不归档。",
+  "author": {
+    "name": "Complete Mark"
+  },
+  "keywords": [
+    "codex",
+    "thread",
+    "status",
+    "对话状态"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "对话状态",
+    "shortDescription": "标记已完成、已废弃或未完成，保留对话。",
+    "category": "Productivity",
+    "brandColor": "#087B64"
+  },
+  "hooks": "./hooks/hooks.json"
+}
